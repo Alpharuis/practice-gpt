@@ -37,4 +37,4 @@ app.put("/tasks/:id", (req, res) => {
     res.sendStatus(200);
 });
 
-app.lgit remote add origin https://github.com/Alpharuis/practice-gpt.gitisten(3000, () => console.log("Server running on http://localhost:3000"));
+app.listen(3000, () => console.log("Server running on http://localhost:3000"));
